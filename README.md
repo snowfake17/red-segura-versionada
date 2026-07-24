@@ -25,3 +25,7 @@ Comandos:
 git add README.md
 git commit -m "Actualizar documentacion general del proyecto"
 git push origin docs-generales
+
+## Enfoque de redes
+
+El proyecto permite documentar dispositivos, servicios y segmentación básica de una red escolar.
