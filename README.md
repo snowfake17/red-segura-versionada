@@ -26,6 +26,12 @@ git add README.md
 git commit -m "Actualizar documentacion general del proyecto"
 git push origin docs-generales
 
+actualizar-readme-redes
 ## Enfoque de redes
 
 El proyecto permite documentar dispositivos, servicios y segmentación básica de una red escolar.
+=======
+## Enfoque de ciberseguridad
+
+El proyecto permite identificar riesgos, proponer reglas de firewall y documentar incidentes.
+main
