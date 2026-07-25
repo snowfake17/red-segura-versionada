@@ -25,3 +25,7 @@ Comandos:
 git add README.md
 git commit -m "Actualizar documentacion general del proyecto"
 git push origin docs-generales
+
+## Enfoque de ciberseguridad
+
+El proyecto permite identificar riesgos, proponer reglas de firewall y documentar incidentes.
