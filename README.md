@@ -35,3 +35,25 @@ El proyecto permite documentar dispositivos, servicios y segmentación básica d
 
 El proyecto permite identificar riesgos, proponer reglas de firewall y documentar incidentes.
 main
+
+## Reflexión final
+
+1. ¿Por qué es útil Git en redes y ciberseguridad?
+
+Git permite llevar un historial de cambios en documentos técnicos, configuraciones y reportes de seguridad. Ayuda a saber quién realizó modificaciones y facilita la recuperación de versiones anteriores.
+
+2. ¿Qué ventaja tiene trabajar con ramas?
+
+Las ramas permiten que varios integrantes trabajen al mismo tiempo sin afectar la versión principal del proyecto. También permiten probar cambios antes de integrarlos.
+
+3. ¿Por qué es importante revisar cambios antes de fusionarlos?
+
+La revisión ayuda a detectar errores técnicos, información incorrecta o configuraciones inseguras antes de aplicarlas en la versión principal.
+
+4. ¿Qué pasaría si una configuración de firewall se modifica sin historial?
+
+Sería difícil identificar quién realizó el cambio, cuándo ocurrió y cómo regresar a una configuración segura anterior.
+
+5. ¿Qué información sensible no debe subirse a GitHub?
+
+No deben publicarse contraseñas, claves privadas, credenciales, datos personales, direcciones IP reales de instituciones ni configuraciones de seguridad reales.
